@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Join my group on ReRound</title>
+    <meta name="description" content="Open the link to join a group on ReRound, the daily photo game for friends." />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#08060b" />
+    <!-- What chats show next to the link. Without an address (og:url, canonical): some would pass that one on, and it has no code. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ReRound" />
+    <meta property="og:title" content="Join my group on ReRound" />
+    <meta property="og:description" content="Open the link to join. Different places. Same moment." />
+    <meta property="og:image" content="https://arcticgamesinteractive.github.io/reround/join/preview.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A group of friends around a ring, and an empty place for you." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10.32' fill='none' stroke='%23a66bff' stroke-width='3.36' stroke-linecap='round' stroke-dasharray='8.432 4.536' transform='rotate(-90 12 12)'/%3E%3C/svg%3E" />
+    <link rel="preload" href="/reround/fonts/jakarta-800.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/reround/fonts/jakarta-500.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/reround/invite.css" />
+  </head>
+  <body data-page="join">
+    <a class="logo" href="/reround/" aria-label="ReRound">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.32" fill="none" stroke="#a66bff" stroke-width="3.36" stroke-linecap="round" stroke-dasharray="8.432 4.536" transform="rotate(-90 12 12)" /></svg>
+      <span><b>Re</b>Round</span>
+    </a>
+
+    <main>
+      <div class="picture group" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs>
+            <linearGradient id="purple" x1="0.1" y1="0" x2="0.9" y2="1"><stop stop-color="#b48cff" /><stop offset="1" stop-color="#6d28d9" /></linearGradient>
+            <clipPath id="middle"><circle cx="100" cy="100" r="40.5" /></clipPath>
+          </defs>
+          <circle cx="100" cy="100" r="78" fill="none" stroke="#b48cff" stroke-opacity="0.16" stroke-width="0.7" />
+          <g transform="translate(52 52) scale(0.48) rotate(14 100 100)" fill="none" stroke-width="7.5" stroke-linecap="round">
+            <g class="ring">
+              <path stroke="#d9c2ff" d="M108.64 4.14A96.25 96.25 0 0 1 188.5 62.16" />
+              <path stroke="#b48cff" d="M193.84 78.59A96.25 96.25 0 0 1 163.33 172.48" />
+              <path stroke="#8f55f7" d="M149.36 182.63A96.25 96.25 0 0 1 50.64 182.63" />
+              <path stroke="#7c3aed" d="M36.67 172.48A96.25 96.25 0 0 1 6.16 78.59" />
+              <path stroke="#a66bff" d="M11.5 62.16A96.25 96.25 0 0 1 91.36 4.14" />
+            </g>
+          </g>
+          <circle cx="100" cy="100" r="40.5" fill="url(#purple)" />
+          <g fill="#fff" clip-path="url(#middle)">
+            <path fill-opacity="0.6" d="M78 81a9 9 0 1 1 0 18a9 9 0 1 1 0-18zM122 81a9 9 0 1 1 0 18a9 9 0 1 1 0-18zM55 146c0-28 8-43 23-43s23 15 23 43zM99 146c0-28 8-43 23-43s23 15 23 43z" />
+            <path stroke="#8445e4" stroke-width="3" d="M100 77a11.5 11.5 0 1 1 0 23a11.5 11.5 0 1 1 0-23zM75 146c0-26 9-41 25-41s25 15 25 41z" />
+          </g>
+          <g class="around">
+            <!-- Who sent the link: the first letter of the username. Without one, somebody. -->
+            <g>
+              <circle cx="32.45" cy="139" r="22" fill="url(#purple)" />
+              <text id="letter" x="32.45" y="145.7" fill="#fff" font-family="Jakarta, system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle" hidden></text>
+              <path id="somebody" fill="#fff" fill-opacity="0.94" d="M32.45 129.6a4.9 4.9 0 1 1 0 9.8a4.9 4.9 0 1 1 0-9.8zM22.85 148.2c0-5 4-7.4 9.6-7.4s9.6 2.4 9.6 7.4z" />
+            </g>
+            <g>
+              <circle cx="32.45" cy="61" r="22" fill="#3d2763" />
+              <path fill="#a98ad9" d="M32.45 51.6a4.9 4.9 0 1 1 0 9.8a4.9 4.9 0 1 1 0-9.8zM22.85 70.2c0-5 4-7.4 9.6-7.4s9.6 2.4 9.6 7.4z" />
+            </g>
+            <g>
+              <circle cx="100" cy="22" r="22" fill="#3d2763" />
+              <path fill="#a98ad9" d="M100 12.6a4.9 4.9 0 1 1 0 9.8a4.9 4.9 0 1 1 0-9.8zM90.4 31.2c0-5 4-7.4 9.6-7.4s9.6 2.4 9.6 7.4z" />
+            </g>
+            <g>
+              <circle cx="167.55" cy="61" r="22" fill="#3d2763" />
+              <path fill="#a98ad9" d="M167.55 51.6a4.9 4.9 0 1 1 0 9.8a4.9 4.9 0 1 1 0-9.8zM157.95 70.2c0-5 4-7.4 9.6-7.4s9.6 2.4 9.6 7.4z" />
+            </g>
+            <g>
+              <circle cx="167.55" cy="139" r="22" fill="#3d2763" />
+              <path fill="#a98ad9" d="M167.55 129.6a4.9 4.9 0 1 1 0 9.8a4.9 4.9 0 1 1 0-9.8zM157.95 148.2c0-5 4-7.4 9.6-7.4s9.6 2.4 9.6 7.4z" />
+            </g>
+            <!-- The place for whoever opens it. -->
+            <g fill="none" stroke-linecap="round">
+              <circle cx="100" cy="178" r="22" fill="#130c1c" />
+              <circle cx="100" cy="178" r="21" stroke="#5a3d85" stroke-width="2" stroke-dasharray="21.4 5" />
+              <path stroke="#b48cff" stroke-width="2.4" d="M93.5 178h13M100 171.5v13" />
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <h1 id="title">You're invited</h1>
+      <p class="lead" id="lead">to ReRound, the daily photo game for friends.</p>
+      <a class="button" id="open" href="reround://" hidden>Open in ReRound</a>
+
+      <section class="card">
+        <h2 id="get">Don't have ReRound yet?</h2>
+        <p>Every day one of you starts a round, and everyone has three minutes to join with a selfie.</p>
+        <p id="soon">It's coming to Google&nbsp;Play and the App&nbsp;Store.</p>
+        <div class="stores" id="stores" hidden></div>
+        <p id="then" hidden>Once it's on your phone, open this link again.</p>
+      </section>
+    </main>
+
+    <footer><a href="/reround/">About ReRound</a><a href="/reround/privacy/">Privacy policy</a></footer>
+
+    <script src="/reround/invite.js"></script>
+  </body>
+</html>

@@ -1,0 +1,85 @@
+/* The pages behind the links that friends send each other: add/ and join/. */
+@font-face { font-family: Jakarta; font-weight: 500; font-display: swap; src: url(/reround/fonts/jakarta-500.woff2) format("woff2"); }
+@font-face { font-family: Jakarta; font-weight: 700; font-display: swap; src: url(/reround/fonts/jakarta-700.woff2) format("woff2"); }
+@font-face { font-family: Jakarta; font-weight: 800; font-display: swap; src: url(/reround/fonts/jakarta-800.woff2) format("woff2"); }
+
+:root { color-scheme: dark; }
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; background: #08060b; }
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: calc(env(safe-area-inset-top) + 22px) calc(env(safe-area-inset-right) + 20px) calc(env(safe-area-inset-bottom) + 20px) calc(env(safe-area-inset-left) + 20px);
+  color: #fff;
+  font: 500 16px/1.45 Jakarta, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  text-align: center;
+}
+a { color: #b48cff; }
+a:focus-visible { outline: 3px solid #d9c2ff; outline-offset: 3px; }
+
+.logo { display: inline-flex; align-items: center; gap: 9px; color: #fff; font-weight: 800; font-size: 24px; letter-spacing: -0.02em; text-decoration: none; }
+.logo b { color: #a66bff; font-weight: 800; }
+.logo svg { width: 27px; height: 27px; }
+
+main { display: flex; flex: 1; flex-direction: column; align-items: center; justify-content: center; width: 100%; max-width: 440px; padding: 34px 0 28px; }
+
+.picture { --size: min(52vw, 204px, 28vh); position: relative; width: var(--size); height: var(--size); margin-bottom: 28px; }
+.picture::before {
+  position: absolute;
+  /* As far as the light reaches, but never further than the screen. */
+  inset: -90% max(-90%, 50% - 50vw);
+  z-index: -1;
+  background: radial-gradient(circle calc(var(--size) * 1.4), rgba(124, 58, 237, 0.55), rgba(124, 58, 237, 0.3) 35%, rgba(124, 58, 237, 0.08) 70%, rgba(124, 58, 237, 0));
+  content: "";
+  pointer-events: none;
+}
+.picture.group { --size: min(76vw, 296px, 40vh); margin-bottom: 20px; }
+.picture.group::before { background: radial-gradient(circle calc(var(--size) * 1.05), rgba(124, 58, 237, 0.55), rgba(124, 58, 237, 0.3) 35%, rgba(124, 58, 237, 0.08) 70%, rgba(124, 58, 237, 0)); }
+.picture svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* The ring of the logo turns, and the people of a group slowly go around it. */
+.ring, .around, .around > g { transform-box: view-box; transform-origin: center; animation: turn 51s linear infinite; }
+.around, .around > g { animation-duration: 90s; }
+/* Everyone stays upright. */
+.around > g { transform-box: fill-box; animation-direction: reverse; }
+@keyframes turn { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .ring, .around, .around > g { animation: none; } }
+
+h1, h2, p { text-wrap: balance; }
+h1 { font-size: 32px; font-weight: 800; line-height: 1.18; letter-spacing: -0.02em; overflow-wrap: anywhere; }
+h1 span { display: block; }
+h1.long { font-size: 26px; }
+.lead { max-width: 21em; margin-top: 10px; color: #d6cce3; font-size: 17px; }
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 60px;
+  margin-top: 28px;
+  padding: 8px 28px;
+  border: 1px solid rgba(224, 206, 255, 0.4);
+  border-radius: 30px;
+  background: linear-gradient(rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0) 60%), #7733e3;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.12s;
+}
+.button:active { transform: scale(0.97); }
+
+.card { width: 100%; margin-top: 28px; padding: 20px; border: 1px solid #2e2140; border-radius: 24px; background: linear-gradient(#24163e, #140d1c); }
+.card h2 { font-size: 18px; font-weight: 700; line-height: 1.3; }
+.card p { margin-top: 6px; color: #d6cce3; font-size: 15px; }
+.stores { display: flex; gap: 10px; margin-top: 16px; }
+.stores a { flex: 1; padding: 13px 10px; border: 1px solid #4a3368; border-radius: 24px; background: #241830; color: #fff; font-weight: 700; text-decoration: none; }
+
+footer { color: #a397b3; font-size: 13px; }
+footer a { display: inline-block; padding: 8px 10px; color: inherit; }

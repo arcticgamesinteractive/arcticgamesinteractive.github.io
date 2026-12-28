@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Add me on ReRound</title>
+    <meta name="description" content="Open the link to become friends on ReRound, the daily photo game for friends." />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#08060b" />
+    <!-- What chats show next to the link. Without an address (og:url, canonical): some would pass that one on, and it has no code. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ReRound" />
+    <meta property="og:title" content="Add me on ReRound" />
+    <meta property="og:description" content="Open the link to become friends. Different places. Same moment." />
+    <meta property="og:image" content="https://arcticgamesinteractive.github.io/reround/add/preview.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Two rings side by side: a friend, and an empty place for you." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10.32' fill='none' stroke='%23a66bff' stroke-width='3.36' stroke-linecap='round' stroke-dasharray='8.432 4.536' transform='rotate(-90 12 12)'/%3E%3C/svg%3E" />
+    <link rel="preload" href="/reround/fonts/jakarta-800.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/reround/fonts/jakarta-500.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/reround/invite.css" />
+  </head>
+  <body data-page="add">
+    <a class="logo" href="/reround/" aria-label="ReRound">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.32" fill="none" stroke="#a66bff" stroke-width="3.36" stroke-linecap="round" stroke-dasharray="8.432 4.536" transform="rotate(-90 12 12)" /></svg>
+      <span><b>Re</b>Round</span>
+    </a>
+
+    <main>
+      <div class="picture" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <g transform="rotate(14 100 100)" fill="none" stroke-width="7.5" stroke-linecap="round">
+            <g class="ring">
+              <path stroke="#d9c2ff" d="M108.64 4.14A96.25 96.25 0 0 1 188.5 62.16" />
+              <path stroke="#b48cff" d="M193.84 78.59A96.25 96.25 0 0 1 163.33 172.48" />
+              <path stroke="#8f55f7" d="M149.36 182.63A96.25 96.25 0 0 1 50.64 182.63" />
+              <path stroke="#7c3aed" d="M36.67 172.48A96.25 96.25 0 0 1 6.16 78.59" />
+              <path stroke="#a66bff" d="M11.5 62.16A96.25 96.25 0 0 1 91.36 4.14" />
+            </g>
+          </g>
+        </svg>
+        <svg viewBox="0 0 200 200">
+          <defs>
+            <linearGradient id="purple" x1="0.1" y1="0" x2="0.9" y2="1"><stop stop-color="#b48cff" /><stop offset="1" stop-color="#6d28d9" /></linearGradient>
+            <clipPath id="face"><circle cx="100" cy="100" r="85" /></clipPath>
+          </defs>
+          <circle cx="100" cy="100" r="85" fill="url(#purple)" />
+          <!-- The first letter of the username. Without one, somebody. -->
+          <text id="letter" x="100" y="126" fill="#fff" font-family="Jakarta, system-ui, sans-serif" font-size="74" font-weight="700" text-anchor="middle" hidden></text>
+          <g id="somebody" fill="#fff" fill-opacity="0.94" clip-path="url(#face)"><circle cx="100" cy="86" r="29" /><path d="M44 186c0-39 24-57 56-57s56 18 56 57z" /></g>
+        </svg>
+      </div>
+
+      <h1 id="title">You're invited</h1>
+      <p class="lead" id="lead">to ReRound, the daily photo game for friends.</p>
+      <a class="button" id="open" href="reround://" hidden>Open in ReRound</a>
+
+      <section class="card">
+        <h2 id="get">Don't have ReRound yet?</h2>
+        <p>Every day one of you starts a round, and everyone has three minutes to join with a selfie.</p>
+        <p id="soon">It's coming to Google&nbsp;Play and the App&nbsp;Store.</p>
+        <div class="stores" id="stores" hidden></div>
+        <p id="then" hidden>Once it's on your phone, open this link again.</p>
+      </section>
+    </main>
+
+    <footer><a href="/reround/">About ReRound</a><a href="/reround/privacy/">Privacy policy</a></footer>
+
+    <script src="/reround/invite.js"></script>
+  </body>
+</html>
