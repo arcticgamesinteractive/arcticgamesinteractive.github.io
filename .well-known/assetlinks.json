@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.arcticgamesinteractive.reround",
+      "sha256_cert_fingerprints": [
+        "D6:DF:7A:32:BF:B7:10:6C:C1:77:9E:EC:29:4E:EA:3B:32:A6:09:C4:5D:E4:86:92:0F:15:8C:07:22:2D:54:81",
+        "2E:8B:D0:2E:CE:89:A1:66:7C:2F:3D:7A:07:DF:A5:E6:45:49:05:C4:2E:C3:FC:74:C1:BB:CA:EE:4A:6C:48:D9",
+        "98:28:75:98:72:21:92:26:9E:BA:FD:6B:FB:48:2E:7A:3A:27:5D:7E:F6:F0:11:54:B4:CC:9C:B7:8B:CE:7E:F9",
+        "62:74:04:89:1A:CC:63:3D:81:91:8D:29:45:59:D1:A3:04:D8:D3:62:CC:92:D5:63:51:FC:A5:FD:FD:01:31:6C"
+      ]
+    }
+  }
+]
